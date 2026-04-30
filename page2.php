@@ -11,8 +11,9 @@
     <div class="container nav">
         <h1>Nazril.</h1>
         <div>
-            <a href="index.html">Home</a>
-            <a href="page2.html" class="active">Kontak</a>
+            <a href="index.php">Home</a>
+            <a href="page2.php" class="active">Kontak</a>
+            <a href="login.php" class="btn">Login</a>
         </div>
     </div>
 </header>

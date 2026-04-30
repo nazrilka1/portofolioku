@@ -12,8 +12,9 @@
     <div class="container nav">
         <h1>Nazril.</h1>
         <div>
-            <a href="index.html" class="active">Home</a>
-            <a href="page2.html">Kontak</a>
+            <a href="index.php" class="active">Home</a>
+            <a href="page2.php">Kontak</a>
+            <a href="login.php" class="btn">Login</a>
         </div>
     </div>
 </header>
@@ -21,27 +22,18 @@
 <section class="hero">
     <div class="container hero-grid">
         <div class="hero-text">
-            <h2>Hi, I’m Nazril 👋</h2>
-            <h1>Building Modern Websites</h1>
+            <h2>Hi👋, I’m </h2>
+            <h1>Nazril Hidayat</h1>
             <p>Saya mahasiswa Informatika yang fokus membuat website clean, modern, dan user-friendly.</p>
 
             <div class="hero-btns">
                 <a href="page2.html" class="btn">Hire Me</a>
-                <a href="#" class="btn-outline">Download CV</a>
+                <a href="cv-nazril.pdf" target="_blank" class="btn">View CV</a>
+                <a href="cv-nazril.pdf" download class="btn-outline">Download CV</a>
             </div>
         </div>
 
         <img src="poto1.jpg" alt="Foto">
-    </div>
-</section>
-
-<section class="section">
-    <div class="container">
-        <h2 class="title">About Me</h2>
-        <p class="desc">
-            Mahasiswa Teknik Informatika Universitas Mataram yang memiliki minat dalam web development,
-            UI design, dan teknologi digital modern.
-        </p>
     </div>
 </section>
 
@@ -100,11 +92,6 @@
             <p>MTs NWDI Rumbuk (2018 - 2021)</p>
         </div>
     </div>
-</section>
-
-<section class="section center">
-    <h2>Tertarik bekerja sama?</h2>
-    <a href="page2.html" class="btn">Hubungi Saya</a>
 </section>
 
 <footer>
